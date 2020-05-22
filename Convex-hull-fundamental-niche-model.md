@@ -11,7 +11,7 @@ Given
 
 Putting the whole thing together produces the following script:
 
-```
+```R
 #-------------------------------------------------------------------------------
 
 # R version 3.5.3 (2019-03-11) -- "Great Truth"
