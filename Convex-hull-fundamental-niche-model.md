@@ -5,6 +5,10 @@ Given
 [[images/temperature-global-map.png]]
 [[images/rainfall-global-map.png]]
 
+[[images/fundamental-niche-env-space.png]]
+
+[[images/fundamental-niche-geo-space.png]]
+
 Putting the whole thing together produces the following script:
 
 ```
