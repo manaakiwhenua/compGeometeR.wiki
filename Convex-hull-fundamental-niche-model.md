@@ -5,15 +5,15 @@ We can get data on where hedgehogs are known to occur from the [Global Biodivers
 [[images/temp-occ-global-map.png]]
 [[images/rain-occ-global-map.png]]
 
-By extracting the climatic data at the occurrence locations and plotting these in environmental space we can get a sample of the climatic conditions that are suitable for this species, and by using `compGeometeR` to create a convex hull around the occurrences an estimate of the species' fundamental niche can be made.
+By extracting the climatic data at the occurrence locations and plotting these in environmental space we can get a sample of the climatic conditions that are suitable for this species, and by using `compGeometeR`'s `convex_hull` function we can create a convex hull around the occurrences an estimate of the species' fundamental niche can be made.
 
 [[images/fundamental-niche-env-space.png]]
 
-Having defined the convex hull the climatic conditions for all locations on the planet can be compared to the convex hull to see if the conditions are within the convex hull or not.  When mapped out we can then get a sense of where the European hedgehog could exist.  Europe is the natural range of the species, so it is not surprising that the climatic conditions are highly suitable here, but we can also see that the conditions in New Zealand where the hedgehog is an invasive species are unfortunately also very suitable.  There are also many other parts of the world that are climatically suitable if it were to invade there too, so it is very sensible that countries like Australia do not allow hedgehogs to be brought into the country.
+Having defined the convex hull, using `compGeometeR`'s `in_convex_hull` function the climatic conditions for all locations on the planet can be compared to the convex hull to see if the conditions are within the fundamental niche or not.  When mapped out we can then get a sense of where the European hedgehog could exist.  Europe is the natural range of the species, so it is not surprising that the climatic conditions are suitable here, but we can also see that the conditions in New Zealand where the hedgehog is an invasive species are unfortunately also suitable.  There are also many other parts of the world that are climatically suitable if it were to invade there too, so it is very sensible that countries like Australia do not allow hedgehogs to be brought into the country.
 
 [[images/fundamental-niche-geo-space.png]]
 
-Putting the whole thing together produces the following script:
+The following script puts that whole process together, and reproduces the figures above:
 
 ```R
 #-------------------------------------------------------------------------------
