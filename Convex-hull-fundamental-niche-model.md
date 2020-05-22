@@ -2,8 +2,8 @@ One common ecological application of a [convex hull](https://en.wikipedia.org/wi
 
 Given 
 
-[[images/temperature-global-map.png]]
-[[images/rainfall-global-map.png]]
+[[images/temp-occ-global-map.png]]
+[[images/rain-occ-global-map.png]]
 
 [[images/fundamental-niche-env-space.png]]
 
@@ -28,8 +28,12 @@ mean_annual_temperature = bioclim[[1]] / 10 # divide by 10 to adjust units
 total_annual_rainfall = bioclim[[12]]
 plot(mean_annual_temperature, col=colorRampPalette(c("pink", "firebrick"))(10),
      main=expression(paste("Mean annual temperature (", degree, "C)")))
+points(hedgehogCoords, pch=16, cex=0.5)
+legend("bottomleft", legend=c("Hedgehog occurrence"), pch=16, bty="n", pt.cex=0.5)
 plot(total_annual_rainfall, col=colorRampPalette(c("skyblue", "darkblue"))(10),
      main="Annual rainfall (mm)")
+points(hedgehogCoords, pch=16, cex=0.5)
+legend("bottomleft", legend=c("Hedgehog occurrence"), pch=16, bty="n", pt.cex=0.5)
 
 #-------------------------------------------------------------------------------
 
