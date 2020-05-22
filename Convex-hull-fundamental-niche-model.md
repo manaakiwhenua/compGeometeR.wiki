@@ -3,6 +3,4 @@ One common ecological application of a [convex hull](https://en.wikipedia.org/wi
 Given 
 
 [[images/temperature-global-map.png]]
-
-
 [[images/rainfall-global-map.png]]
