@@ -26,6 +26,12 @@ library(rgbif) # version 1.3.0
 
 #-------------------------------------------------------------------------------
 
+# Download occurrence data from GBIF (https://www.gbif.org/)
+hedgehog = occ_data(scientificName = "Erinaceus europaeus", hasCoordinate=TRUE)
+hedgehogCoords = hedgehog$data[,c("decimalLongitude", "decimalLatitude")]
+
+#-------------------------------------------------------------------------------
+
 # Download bioclimate data from WorldClim (https://www.worldclim.org/)
 bioclim = getData('worldclim', var='bio', res=10)
 mean_annual_temperature = bioclim[[1]] / 10 # divide by 10 to adjust units
@@ -41,15 +47,10 @@ legend("bottomleft", legend=c("Hedgehog occurrence"), pch=16, bty="n", pt.cex=0.
 
 #-------------------------------------------------------------------------------
 
-# Download occurrence data from GBIF (https://www.gbif.org/)
-hedgehog = occ_data(scientificName = "Erinaceus europaeus", hasCoordinate=TRUE)
-hedgehogCoords = hedgehog$data[,c("decimalLongitude", "decimalLatitude")]
 # Extract the climate data for each location
 tempData = extract(mean_annual_temperature, hedgehogCoords)
 rainData = extract(total_annual_rainfall, hedgehogCoords)
 hedgehogData = cbind(hedgehogCoords, tempData, rainData)
-
-#-------------------------------------------------------------------------------
 
 # Create the fundamental niche as a convex hull
 fundNiche = convex_hull(hedgehogData[,c("tempData", "rainData")])
@@ -77,7 +78,6 @@ nicheValues = in_convex_hull(fundNiche, globalClimate)
 # Create new global raster and apply niche values
 globalNiche = mean_annual_temperature
 values(globalNiche) = nicheValues
-globalNiche = mask(globalNiche, mask=mean_annual_temperature)
 
 # Plot prediction and occurrences
 plot(globalNiche, col=colorRampPalette(c("grey", "red"))(2),
