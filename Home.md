@@ -6,6 +6,6 @@ By not providing bespoke functions that apply computational geometry algorithms 
 
 To try and make finding useful code recipes easier, the different ways `compGeometeR` computational geometry functionality can be applied have been broken into several categories:
 
-## Niche Modelling
+## Ecological niche modelling
 * [Convex hull fundamental niche model](https://github.com/manaakiwhenua/compGeometeR/wiki/Convex-hull-fundamental-niche-model)
 
