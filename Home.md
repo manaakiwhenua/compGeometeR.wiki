@@ -9,9 +9,3 @@ To try and make finding useful code recipes easier, the different ways `compGeom
 ## Niche Modelling
 * [Convex hull fundamental niche model](https://github.com/manaakiwhenua/compGeometeR/wiki/Convex-hull-fundamental-niche-model)
 
-## Range modelling
-* Alpha-shape range
-* AOO and EOO - maybe?
-
-## Spatial network modelling
-* Delaunay triangulation network
