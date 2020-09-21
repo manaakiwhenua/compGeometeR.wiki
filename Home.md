@@ -7,5 +7,7 @@ By not providing bespoke functions that apply computational geometry algorithms 
 To try and make finding useful code recipes easier, the different ways `compGeometeR` computational geometry functionality can be applied have been broken into several categories:
 
 ## Ecological niche modelling
-* [Convex hull fundamental niche model](https://github.com/manaakiwhenua/compGeometeR/wiki/Convex-hull-fundamental-niche-model)
+* [Convex hull fundamental niche model](https://github.com/manaakiwhenua/compGeometeR/wiki/convex-hull-fundamental-niche-model)
 
+## High performance computing
+* [`find_simplex` parallelisation](https://github.com/manaakiwhenua/compGeometeR/wiki/find-simplex-parallelisation)
