@@ -7,7 +7,7 @@ By not providing bespoke functions that apply computational geometry algorithms 
 To try and make finding useful code recipes easier, the different ways `compGeometeR` computational geometry functionality can be applied have been broken into several categories:
 
 ## Plotting and visualisation
-* [3D convex hull](https://github.com/manaakiwhenua/compGeometeR/wiki/3d-convex-hull)
+* [3D convex hull](https://github.com/manaakiwhenua/compGeometeR/wiki/Plotting-a-3d-convex-hull)
 
 ## Ecological niche modelling
 * [Convex hull fundamental niche model](https://github.com/manaakiwhenua/compGeometeR/wiki/convex-hull-fundamental-niche-model)
